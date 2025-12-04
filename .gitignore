@@ -1,0 +1,43 @@
+# Node modules (backend + mobile-app)
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+logs/
+*.log
+
+# Build outputs
+build/
+dist/
+.expo/
+
+# Cache
+.cache/
+.metro/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mobile specific
+mobile-app/.expo/
+mobile-app/node_modules/
+
+# Backend specific
+backend/node_modules/
+backend/database.sqlite
+backend/logs/
